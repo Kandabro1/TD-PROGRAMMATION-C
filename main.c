@@ -24,13 +24,13 @@ int main() {
     int nb_solutions = equation_second_degre(1, -3, 2, &racine1, &racine2);
     
     if (nb_solutions == -1) {
-        printf("   Infinité de solutions\n");
+        printf("L'equation admet une infinité de solutions\n");
     } else if (nb_solutions == 0) {
-        printf("   Aucune solution réelle\n");
+        printf("Aucune solution réelle de l'quation\n");
     } else if (nb_solutions == 1) {
-        printf("   Une solution : x = %.2f\n", racine1);
+        printf("l'equation admet une solution : x = %.2f\n", racine1);
     } else if (nb_solutions == 2) {
-        printf("   Deux solutions : x1 = %.2f, x2 = %.2f\n", racine1, racine2);
+        printf("L'equation admet deux solutions : x1 = %.2f, x2 = %.2f\n", racine1, racine2);
     }
     
     return EXIT_SUCCESS;
